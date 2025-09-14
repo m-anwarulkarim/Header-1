@@ -1,3 +1,4 @@
+// If you want to use this you need to use react router for link and you have to install shadcn
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
